@@ -15,8 +15,8 @@ from collections import defaultdict
 
 warnings.filterwarnings('ignore')
 
-# ==== CHANGE THIS TO YOUR OWN DIRECTORY ====
-BASE_DIR = r"C:\Path\To\Your\Project"
+# Paths are set relative to this script, so no editing is needed
+BASE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "Data", "Final Dataset")
 
 # %% MODEL ESTIMATION AND ANALYSIS
 
@@ -564,7 +564,7 @@ def format_variable_name_latex(var_name, is_traditional):
         prefix = r'\Delta_2 '
         var_name = var_name[3:]
 
-    lag_match = re.search('_L(\d+)', 'var_name')
+    lag_match = re.search(r'_L(\d+)', var_name)
     subscript = f'_{{t-{lag_match.group(1)}}}' if lag_match else ""
     if lag_match:
         var_name = var_name[:lag_match.start()]

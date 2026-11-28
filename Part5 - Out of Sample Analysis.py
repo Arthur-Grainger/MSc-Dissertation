@@ -12,8 +12,8 @@ from scipy import stats
 
 warnings.filterwarnings('ignore')
 
-# ==== CHANGE THIS TO YOUR OWN DIRECTORY ====
-BASE_DIR = r"C:\Path\To\Your\Project"
+# Paths are set relative to this script, so no editing is needed
+BASE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "Data", "Final Dataset")
 
 excel_output_dir = os.path.join(BASE_DIR, 'out-of-sample')
 

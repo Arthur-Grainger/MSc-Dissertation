@@ -5,8 +5,8 @@ from typing import List, Dict
 
 # %% Define directories and configuration
 
-# ==== CHANGE THIS TO YOUR OWN DIRECTORY ====
-BASE_DIR = r"C:\Path\To\Your\Project"
+# Paths are set relative to this script, so no editing is needed
+BASE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "Data")
 
 # Configuration for averaging Google Trends data
 SAMPLE_FOLDER_NAMES = [
