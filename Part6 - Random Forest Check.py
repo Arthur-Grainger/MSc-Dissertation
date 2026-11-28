@@ -10,11 +10,11 @@ warnings.filterwarnings('ignore')
 
 # %% Define the base path to your final dataset directory
 
-# ==== CHANGE THIS TO YOUR OWN DIRECTORY ====
-BASE_DIR = r"C:\Path\To\Your\Project" 
+# Paths are set relative to this script, so no editing is needed
+BASE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "Data", "Final Dataset")
 
 INPUT_FILENAME = 'final_dataset_ar_only_lags.xlsx'
-OUTPUT_DIR = 'random_forest_analysis'
+OUTPUT_DIR = os.path.join(BASE_DIR, 'random_forest_analysis')
 EXCEL_RESULTS_PATH = os.path.join(BASE_DIR, 'out-of-sample', 'Model_Out_of_Sample_Analysis_Results.xlsx')
 
 # %% Main Analysis Functions

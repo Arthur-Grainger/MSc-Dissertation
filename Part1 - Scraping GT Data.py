@@ -5,8 +5,8 @@ from typing import Dict, List, Tuple
 
 # %% Define directories
 
-# ==== CHANGE THIS TO YOUR OWN DIRECTORY ====
-BASE_DIR = r"C:\Path\To\Your\Project"
+# Paths are set relative to this script, so no editing is needed
+BASE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "Data")
 
 GOOGLE_TRENDS_OUTPUT_PATH = os.path.join(BASE_DIR, "Automated GT Data #") # Replace '#' with the iteration number
 
