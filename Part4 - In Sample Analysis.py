@@ -564,7 +564,7 @@ def format_variable_name_latex(var_name, is_traditional):
         prefix = r'\Delta_2 '
         var_name = var_name[3:]
 
-    lag_match = re.search('_L(\d+)', 'var_name')
+    lag_match = re.search(r'_L(\d+)', var_name)
     subscript = f'_{{t-{lag_match.group(1)}}}' if lag_match else ""
     if lag_match:
         var_name = var_name[:lag_match.start()]
